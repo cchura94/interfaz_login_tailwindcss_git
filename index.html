@@ -1,11 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Login Atractivo Moderno</title>
+    <style>
+        /* Un pequeño patrón de fondo sutil para el lado visual */
+        .bg-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2v-4h4v-2h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2v-4h4v-2H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
 </head>
-<body>
-    <h1>Entendiendo Ramas (Branch) en Git</h1>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4 md:p-0">
+
+    <div class="bg-white w-full max-w-5xl rounded-3xl shadow-2xl flex flex-col md:flex-row overflow-hidden border border-slate-100">
+        
+        <div class="w-full md:w-1/2 bg-gradient-to-br from-indigo-600 to-purple-700 p-12 flex flex-col justify-between text-white bg-pattern relative">
+            
+            <div class="flex items-center gap-2 relative z-10">
+                <div class="p-2.5 bg-white/10 rounded-xl backdrop-blur-sm border border-white/20">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Pixel<span class="font-light opacity-80">Flow</span></span>
+            </div>
+
+            <div class="relative z-10 my-16 md:my-0">
+                <h2 class="text-4xl md:text-5xl font-extrabold leading-tight tracking-tighter">
+                    Impulsa tu <br>creatividad digital.
+                </h2>
+                <p class="mt-6 text-indigo-100 text-lg max-w-md opacity-90 leading-relaxed">
+                    Accede a la plataforma líder para diseñadores y desarrolladores. Gestiona tus proyectos con estilo.
+                </p>
+            </div>
+
+            <div class="relative z-10 text-sm text-indigo-200 opacity-80 mt-auto">
+                © 2026 PixelFlow Inc. — Creatividad sin límites.
+            </div>
+
+            <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-purple-500 rounded-full blur-[100px] opacity-40"></div>
+        </div>
+
+        <div class="w-full md:w-1/2 p-8 sm:p-12 md:p-16 flex flex-col justify-center">
+            
+            <div class="mb-10">
+                <h1 class="text-4xl font-extrabold text-slate-900 tracking-tighter">Iniciar sesión</h1>
+                <p class="text-slate-600 mt-3 text-base">¿Nuevo por aquí? <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-800 transition">Crea una cuenta gratuita</a>.</p>
+            </div>
+
+            <form action="#" class="space-y-6">
+                
+                <div class="relative">
+                    <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">Correo electrónico</label>
+                    <div class="relative group">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 group-focus-within:text-indigo-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207"></path></svg>
+                        </div>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email"
+                            placeholder="tunombre@empresa.com"
+                            class="w-full pl-11 pr-4 py-3.5 border border-slate-200 rounded-xl bg-white text-slate-900 placeholder:text-slate-400 focus:ring-2 focus:ring-indigo-200 focus:border-indigo-400 transition duration-150 shadow-sm"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <label for="password" class="block text-sm font-medium text-slate-700">Contraseña</label>
+                        <a href="#" class="text-xs font-semibold text-indigo-600 hover:text-indigo-800 transition">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    <div class="relative group">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 group-focus-within:text-indigo-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        </div>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password"
+                            placeholder="••••••••••"
+                            class="w-full pl-11 pr-4 py-3.5 border border-slate-200 rounded-xl bg-white text-slate-900 placeholder:text-slate-400 focus:ring-2 focus:ring-indigo-200 focus:border-indigo-400 transition duration-150 shadow-sm"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between pt-1">
+                    <div class="flex items-center">
+                        <input type="checkbox" id="remember" class="h-4 w-4 text-indigo-600 border-slate-300 rounded focus:ring-indigo-500 cursor-pointer">
+                        <label for="remember" class="ml-2.5 text-sm text-slate-600 cursor-pointer">Mantener sesión iniciada</label>
+                    </div>
+                </div>
+
+                <div class="pt-2">
+                    <button 
+                        type="submit" 
+                        class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-4 px-6 rounded-xl transition duration-200 shadow-md shadow-indigo-200 flex items-center justify-center gap-3 transform active:scale-[0.98]"
+                    >
+                        Ingresar a mi cuenta
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </button>
+                </div>
+            </form>
+
+            <div class="relative my-9">
+                <div class="absolute inset-0 flex items-center" aria-hidden="true">
+                    <div class="w-full border-t border-slate-200"></div>
+                </div>
+                <div class="relative flex justify-center text-sm">
+                    <span class="px-3 bg-white text-slate-500">O continuar con</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <button class="flex items-center justify-center gap-2.5 py-3 px-4 border border-slate-200 rounded-xl hover:bg-slate-50 transition duration-150 active:bg-slate-100 shadow-sm">
+                    <img src="https://authjs.dev/img/providers/google.svg" alt="Google" class="h-5 w-5">
+                    <span class="text-sm font-medium text-slate-700">Google</span>
+                </button>
+                <button class="flex items-center justify-center gap-2.5 py-3 px-4 border border-slate-200 rounded-xl hover:bg-slate-50 transition duration-150 active:bg-slate-100 shadow-sm">
+                    <img src="https://authjs.dev/img/providers/github.svg" alt="GitHub" class="h-5 w-5">
+                    <span class="text-sm font-medium text-slate-700">GitHub</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
 </body>
 </html>
